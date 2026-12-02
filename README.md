@@ -71,9 +71,3 @@ COMPROG2_LMS/
 2. Click the green **Code** button on this page, then **Download ZIP**, and unzip it.
 3. In NetBeans, click **File → Open Project** and select the project folder.
 4. Click **Run** (▶).
-
-### Sample Accounts
-| Role | Username | Password |
-|---|---|---|
-| Admin | `admin1` | `pass` |
-| Client | `client1` | `pass` |
